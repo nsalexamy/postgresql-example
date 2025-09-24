@@ -1,0 +1,23 @@
+= postgresql-example
+
+== How to push Docker image to Docker Hub
+
+[source,shell]
+----
+$ export DOCKERHUB_USERNAME=your_dockerhub_username
+$ export DOCKERHUB_PASSWORD=your_dockerhub_password
+$ export IMAGE_TAG=your_image_tag # e.g., 0.1.0
+
+$ bin/push-to-dockerhub.sh
+----
+
+== How to push Docker image to ECR
+
+[source,shell]
+----
+$ export AWS_REGION=your_aws_region # e.g., us-west-2
+$ export AWS_ACCOUNT_ID=your_aws_account_id
+$ export IMAGE_TAG=your_image_tag # e.g., 0.1.0
+
+$ bin/push-to-ecr.sh
+----
